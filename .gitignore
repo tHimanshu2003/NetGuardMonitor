@@ -1,0 +1,78 @@
+# ------------------------
+# Python
+# ------------------------
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+*.pyo
+*.pyd
+*.pkl
+*.db
+*.sqlite3
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+.Python
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*.ipynb_save
+
+# Logs and Debug
+*.log
+*.out
+*.err
+logs/
+debug.log
+
+# Config / Secrets
+*.ini
+*.cfg
+*.conf
+*.json
+*.yaml
+*.yml
+*.env.local
+secrets.json
+config.json
+
+# Replit Specific
+.replit
+replit.nix
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Test / Coverage
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+.mypy_cache/
+
+# PCAP and Large Data Files
+*.pcap
+*.pcapng
+*.csv
+*.tsv
+*.xlsx
+*.zip
+*.tar
+*.gz
+
+# Build / Distribution
+build/
+dist/
+*.spec
+*.manifest
+*.lock
+*.whl
